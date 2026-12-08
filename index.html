@@ -671,6 +671,91 @@
       gap: 1.35rem;
     }
 
+    /* Daily Weather Banner */
+    .weather-banner {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(15, 76, 117, 0.06), rgba(15, 118, 110, 0.06));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .weather-banner.rain {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(15, 76, 117, 0.08));
+      border-color: rgba(15, 76, 117, 0.25);
+    }
+
+    .weather-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+
+    .weather-ico {
+      font-size: 1.55rem;
+      line-height: 1.15;
+      flex-shrink: 0;
+    }
+
+    .weather-info {
+      font-size: 0.87rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .weather-info strong {
+      color: var(--text);
+    }
+
+    .weather-temp {
+      display: inline-block;
+      font-family: "Outfit", "Noto Sans TC", sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 0.08rem 0.5rem;
+      border-radius: 999px;
+      background: var(--primary-bg);
+      color: var(--primary);
+      margin-left: 0.3rem;
+      vertical-align: middle;
+    }
+
+    .weather-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .cwa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.26rem;
+      padding: 0.36rem 0.68rem;
+      min-height: 36px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary) !important;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+      transition: border-color 0.18s, transform 0.15s, background 0.18s;
+    }
+
+    .cwa-pill:hover {
+      border-color: var(--primary);
+      background: var(--primary-bg);
+      transform: translateY(-1px);
+    }
+
     /* Timeline */
     .timeline {
       list-style: none;
@@ -1422,12 +1507,24 @@
               <div class="badges">
                 <span class="badge">🚗 開車約 3h50m</span>
                 <span class="badge emerald">✅ 已訂：大溪慕杉居</span>
-                <span class="badge green">🌤️ 本週最佳好天氣空檔</span>
+                <span class="badge green">🌤️ 19–27°C 多雲時晴</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">🌤️</span>
+                <div class="weather-info">
+                  <strong>12/13 (日) 桃園大溪天候</strong><span class="weather-temp">19–27°C</span><br />
+                  東北季風減弱空檔，白天多雲時晴短暫回暖，晚起轉陰時多雲短暫雨，是本週最棒的落羽松夕陽拍攝空檔。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6800300" target="_blank" rel="noopener">🌡️ 氣象署・大溪區 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">11:00</span>高雄家中載車出發，國道北上往桃園大溪。</li>
               <li><span class="tl-time">13:00</span><strong>三義車亭服務區</strong>午餐與短暫休息。</li>
@@ -1454,12 +1551,25 @@
                 <span class="badge num">56–59 km</span>
                 <span class="badge num">↑83m / ↓159m</span>
                 <span class="badge green">專用道 95%+</span>
-                <span class="badge emerald">✅ 已訂：承億文旅</span>
+                <span class="badge amber">🌧️ 15–21°C 轉濕涼</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner rain">
+              <div class="weather-main">
+                <span class="weather-ico">🌧️</span>
+                <div class="weather-info">
+                  <strong>12/14 (一) 大溪 → 淡水天候</strong><span class="weather-temp">桃園 16–21°C · 淡水 15–20°C</span><br />
+                  第二波較強東北季風南下，北台灣轉陰有短暫雨且明顯降溫；淡水沿海風勢增強、入夜下探 15–16°C，務必穿防風外套與備雨具。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6800300" target="_blank" rel="noopener">🌡️ 大溪區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6501000" target="_blank" rel="noopener">🌡️ 淡水區 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">08:00</span>大溪慕杉居出發，順流微下坡最省電。</li>
               <li><span class="tl-time">08:10</span><strong>月眉人工濕地</strong>（晨光無風拍倒影）→ <strong>中庄調整池＆中庄吊橋</strong>。</li>
@@ -1495,12 +1605,27 @@
                 <span class="badge num">58–62 km</span>
                 <span class="badge num">↑140m / ↓120m</span>
                 <span class="badge green">專用道 90%+</span>
-                <span class="badge amber">🌤️ 旅途中彈性訂房</span>
+                <span class="badge rose">🌧️ 15–21°C 季風高峰</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner rain">
+              <div class="weather-main">
+                <span class="weather-ico">🌧️</span>
+                <div class="weather-info">
+                  <strong>12/15 (二) 淡水 → 七堵／基隆天候</strong><span class="weather-temp">15–21°C</span><br />
+                  東北季風影響高峰日、全天濕涼且全程往東逆風！淡水多雲時陰有短暫雨且風大；迎風面基隆陰雨機率高、留意局部較大雨勢，出發前看雷達回波決定彈性訂房落點。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6501000" target="_blank" rel="noopener">🌡️ 淡水區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001702" target="_blank" rel="noopener">🌡️ 七堵區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001704" target="_blank" rel="noopener">🌡️ 基隆仁愛 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/OBS_Radar.html" target="_blank" rel="noopener">📡 雷達回波 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">08:00</span>承億文旅出發，直上 2026/5/12 通車的<strong>淡江大橋人行兼自行車道</strong>（雙向常態開放，免搭渡輪），眺望淡水河口與觀音山。</li>
               <li><span class="tl-time">08:40</span>八里端下橋 → <strong>觀海長堤＆十三行文化公園</strong> → <strong>八里左岸＆龍米河濱</strong>。</li>
@@ -1536,12 +1661,26 @@
                 <span class="badge num">55.6 km</span>
                 <span class="badge num">↑395m / ↓408m</span>
                 <span class="badge amber">⚡ 福隆中午必快充</span>
-                <span class="badge amber">🌤️ 旅途中彈性訂房</span>
+                <span class="badge">⛅ 16–24°C 漸轉乾</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">⛅</span>
+                <div class="weather-info">
+                  <strong>12/16 (三) 暖暖 → 貢寮福隆天候（中期趨勢）</strong><span class="weather-temp">16–24°C</span><br />
+                  東北季風開始減弱、水氣漸減回溫，但東北角迎風面仍為多雲時陰偶局部短暫雨；舊草嶺海線段留意陣風側風。行前 3 天請點擊右側氣象署連結複查最新逐時降雨。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001703" target="_blank" rel="noopener">🌡️ 基隆暖暖 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6502600" target="_blank" rel="noopener">🌡️ 貢寮福隆 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/week.html" target="_blank" rel="noopener">📅 一週預報 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">07:40</span>基隆車站搭區間車 7 分鐘至<strong>八堵車站</strong>下車（兩鐵開放＋無障礙電梯；暖暖為無人招呼站無電梯，僅裝攜車袋可下）。</li>
               <li><span class="tl-time">08:00</span>經<strong>暖暖親水公園</strong>切入台 2 丙 → <strong>基平隧道</strong>（2.6km）、十分寮、<strong>平雙隧道</strong>（1.3km，具單車偵測警示）→ <strong>雙溪老街</strong>補給。</li>
@@ -1576,12 +1715,26 @@
                 <span class="badge num">39.5 km</span>
                 <span class="badge green">專用道 85%+</span>
                 <span class="badge rose">🎫 三貂嶺 09:30 已核准</span>
-                <span class="badge emerald">✅ 已訂：大溪慕杉居</span>
+                <span class="badge">⛅ 17–25°C 回溫</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">⛅</span>
+                <div class="weather-info">
+                  <strong>12/17 (四) 雙溪／瑞芳 → 大溪天候（中期趨勢）</strong><span class="weather-temp">17–25°C</span><br />
+                  季風續減弱轉偏東風、氣溫回升；雙溪與瑞芳山城雲量仍偏多偶有零星飄雨，下午回到樹林與大溪轉為多雲較穩定。行前請點右側連結複查最新逐時預報。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6502500" target="_blank" rel="noopener">🌡️ 雙溪區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6501200" target="_blank" rel="noopener">🌡️ 瑞芳區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6800300" target="_blank" rel="noopener">🌡️ 大溪區 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">08:13</span>福隆車站搭 <strong>4013 次區間快</strong>（官方兩鐵班次）→ <strong>08:20</strong> 抵雙溪車站（僅 7 分鐘）。</li>
               <li><span class="tl-time">08:25</span>雙溪騎往牡丹（4.3km，↑94m），經<strong>牡丹落羽松秘境</strong>與<strong>牡丹老街</strong>，約 09:05 抵雙溪牡丹端休憩服務站報到。</li>
@@ -1620,12 +1773,25 @@
                 <span class="badge num">31.4 km</span>
                 <span class="badge num">↑184m / ↓184m</span>
                 <span class="badge green">專用道 90%</span>
-                <span class="badge amber">🍁 石門賞楓期</span>
+                <span class="badge amber">🌤️ 17–25°C 賞楓舒適</span>
               </div>
             </div>
             <span class="chevron-btn" aria-hidden="true">▼</span>
           </div>
           <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">🌤️</span>
+                <div class="weather-info">
+                  <strong>12/18 (五) 桃園大溪／龍潭天候（中期趨勢）</strong><span class="weather-temp">17–25°C</span><br />
+                  偏東風環境，多雲時晴偶有零星短暫雨；清晨偏涼、上午騎車賞石門水庫楓林大道體感相當舒適。行前請點右側連結確認最新預報。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6800300" target="_blank" rel="noopener">🌡️ 大溪區 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6800900" target="_blank" rel="noopener">🌡️ 龍潭區 ↗</a>
+              </div>
+            </div>
             <ul class="timeline">
               <li><span class="tl-time">08:00</span>大溪慕杉居出發 → 經月眉濕地、大溪橋銜接<strong>新建大嵙崁自行車道</strong>。</li>
               <li><span class="tl-time">09:00</span><strong>三坑自然生態公園</strong>與<strong>三坑老街</strong>（推薦阿秋姨牛汶水、客家菜包）。</li>
@@ -1869,6 +2035,8 @@
   <footer>
     <div class="footer-links">
       <a href="#top">回到頂部 ↑</a>
+      <a href="https://www.cwa.gov.tw/V8/C/W/week.html" target="_blank" rel="noopener">中央氣象署一週預報</a>
+      <a href="https://www.cwa.gov.tw/V8/C/W/OBS_Radar.html" target="_blank" rel="noopener">即時雷達回波圖</a>
       <a href="https://taiwan-ebike-rail-map.paullsn93.chatgpt.site/" target="_blank" rel="noopener">台灣電輔折疊單車旅行地圖</a>
       <a href="https://thedarkline.ntpc.gov.tw/tw/apply/index.aspx" target="_blank" rel="noopener">三貂嶺隧道預約官網</a>
     </div>
